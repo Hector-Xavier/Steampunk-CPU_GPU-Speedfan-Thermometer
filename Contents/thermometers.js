@@ -3539,7 +3539,7 @@ function getWindowsSensorNames()
 	   {
                 //log (speedfansenscfg[loopcount].substring(0,10));
                 //sleep(100);
-                if (speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 1" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 2" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 3" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 4")
+                if (speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 1" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 2" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 3" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 4" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 5" || speedfansenscfg[loopcount].substring(0,10) == "xxx Temp 6")
 		{
                      sensorcount = sensorcount + 1;
                      sensorName[sensorcount] = speedfansenscfg[loopcount+1].substring(5,19);
